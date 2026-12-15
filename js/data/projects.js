@@ -10,7 +10,7 @@ export const projects = [
   {
     id: 'graduation-game',
     title: '졸업작품 게임',
-    summary: '졸업작품으로 개발 중인 게임입니다. 게임 오브젝트를 클래스로 설계하며 객체지향 설계를 실전에 적용하고 있습니다.',
+    summary: '2026년 12월 완성을 목표로 개발 중인 졸업작품 게임입니다. 게임 오브젝트를 클래스로 설계하며 객체지향 설계를 실전에 적용하고 있습니다.',
     language: 'Game Engine',
     tags: ['Game Dev', '졸업작품', 'OOP'],
     start: '2026-09',
